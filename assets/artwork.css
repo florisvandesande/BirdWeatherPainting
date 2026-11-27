@@ -16,6 +16,38 @@
     cursor: pointer;
 }
 
+
+#artwork-close {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0.55rem 0.9rem;
+    border: 1px solid #38281c;
+    border-bottom: 3px solid #a4855a;
+    border-radius: 3px;
+    background: #38281c;
+    color: #f0ece6;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: left;
+}
+
+#artwork-close::before {
+    content: "←";
+    margin-right: 0.6rem;
+    color: #e4c995;
+    font: 1.2em/1 Arial, sans-serif;
+}
+
+#artwork-close:hover {
+    background: #4a3525;
+}
+
+#artwork-close:focus-visible {
+    outline: 2px solid #683611;
+    outline-offset: 3px;
+}
+
 .artwork-button {
     position: absolute;
     z-index: 1;
