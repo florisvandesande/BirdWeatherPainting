@@ -37,7 +37,6 @@
     -webkit-overflow-scrolling: touch;
     background: #f0ece6;
     color: #38281c;
-    color-scheme: light;
     text-align: left;
 }
 
@@ -208,44 +207,5 @@
 
     .artwork-bird-description {
         margin-left: 60px;
-    }
-}
-
-@media (prefers-color-scheme: dark) {
-    .artwork-button,
-    .artwork-info button {
-        border: 0;
-        background: #31271e;
-        color: #f8eddb;
-    }
-
-    .artwork-info {
-        background: #1d1a17;
-        color: #f4ecdf;
-        color-scheme: dark;
-    }
-
-    .artwork-bird {
-        border-color: #8c775d;
-    }
-
-    .artwork-bird-links a {
-        background: #31271e;
-        color: #f8eddb;
-    }
-
-    .artwork-bird-links a:focus-visible,
-    .artwork-bird-toggle:focus-visible,
-    .artwork-button:focus,
-    .artwork-sheet :focus {
-        outline-color: #e6bd7d;
-    }
-
-    .artwork-attribution {
-        border-color: #8c775d;
-    }
-
-    .artwork-attribution a {
-        color: #e6c68f;
     }
 }

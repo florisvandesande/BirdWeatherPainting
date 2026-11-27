@@ -42,6 +42,7 @@ Alternatively you can pick a station from [birdweather.com](https://app.birdweat
 - Use locally stored bird illustrations and perches. A missing bird illustration, an empty day, or a loading state uses a local perch.
 - Show each bird's common name in the selected language and its scientific name. The artwork information page lists all unique species heard today and includes BirdWeather-provided Wikipedia summaries and available eBird and Wikipedia links.
 - Choose English, Dutch, French, German, Spanish, Italian, or Brazilian Portuguese. Automatic language follows the browser language.
+- The painting, settings, and bird information always use the light appearance, including on devices set to dark mode.
 - Optionally turn the screen black on a local night schedule. Observation polling pauses while the display is black.
 
 ## Screenshots

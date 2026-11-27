@@ -4,7 +4,6 @@
     padding: 2.5rem 1rem 2rem;
     background: #f0ece6;
     color: #38281c;
-    color-scheme: light;
 }
 
 .setup-page {
@@ -379,51 +378,5 @@
     .setup-choice-buttons button {
         padding: 0.55rem 0.45rem;
         font-size: 0.88rem;
-    }
-}
-
-@media (prefers-color-scheme: dark) {
-    .setup {
-        background: #1d1a17;
-        color: #f4ecdf;
-        color-scheme: dark;
-    }
-
-    .setup input,
-    .setup select {
-        border-color: #786955;
-        background: #29231e;
-        color: #f4ecdf;
-    }
-
-    .setup button,
-    .painting-settings,
-    .setup-choice-buttons button {
-        background: #31271e;
-        color: #f8eddb;
-    }
-
-    .setup-choice-buttons button[aria-pressed="true"],
-    .setup-actions button {
-        background: #f0ece6;
-        color: #38281c;
-    }
-
-    .painting-settings {
-        background: #f0ece6;
-        color: #38281c;
-    }
-
-    .setup-status:not(:empty) {
-        color: #f0c2a1;
-    }
-
-    .setup-header h1:focus,
-    .setup input:focus-visible,
-    .setup select:focus-visible,
-    .setup button:focus-visible,
-    .setup-guide summary:focus-visible,
-    .painting-settings:focus-visible {
-        outline-color: #e6bd7d;
     }
 }
